@@ -9,4 +9,4 @@ The main components are
 * Five pushbuttons (debounced) and five LEDs, directly connected to the FPGA
 * One 8-bit PMOD, directly connected to the FPGA
 
-<img src="https://github.com/Edgar-Conzen/EC16_on_ICE/blob/main/images/EC16%20on%20ICY40.jpg" alt="ICE40UP5K soldered" width="600">
+<img src="https://github.com/Edgar-Conzen/EC16_on_ICE/blob/main/images/IMG_20240617_120016.jpg" alt="ICE40UP5K soldered" width="600">
