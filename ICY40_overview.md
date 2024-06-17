@@ -4,7 +4,7 @@ This is the ICY40 FPGA learning board in it's second revision. There are still a
 The main components are 
 * Lattice ICE40UP5K FPGA
 * Winbond W25Q80 8 MBit Flash for configuration and user code
-* FTDI FT4232H for configuration and as COM-port
+* FTDI FT2232H for configuration and as COM-port
 * Eightfold DIP-switch and 4 digit seven segment display, connected to the FPGA via shift registers
 * Five pushbuttons (debounced) and five LEDs, directly connected to the FPGA
 * One 8-bit PMOD, directly connected to the FPGA
